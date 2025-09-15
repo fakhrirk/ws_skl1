@@ -128,7 +128,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (context) => DetailPageFood2(),
+                            builder: (context) => DetailPageFood1(),
                           ),
                         );
                       },
@@ -146,7 +146,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (context) => DetailPageFood2(),
+                            builder: (context) => DetailPageFood1(),
                           ),
                         );
                       },
@@ -165,7 +165,7 @@ class _HomeScreenState extends State<HomeScreen> {
                         Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (context) => DetailPageFood2(),
+                            builder: (context) => DetailPageFood1(),
                           ),
                         );
                       },
@@ -206,6 +206,92 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               SizedBox(height: 20),
             ],
+          ),
+          SizedBox(
+            height: 200,
+
+            child: ListView(
+              clipBehavior: Clip.none,
+              shrinkWrap: true,
+              scrollDirection: Axis.horizontal,
+
+              children: [
+                GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => DetailPageFood1(),
+                      ),
+                    );
+                  },
+                  child: Cardrecommend(
+                    width: 150,
+                    height: 110,
+                    item: ItemFoodModel(
+                      imagepath: "assets/images_food/mie_goreng1.png",
+                      name: "Mie Mihu",
+                      price: "Rp 28.000",
+                    ),
+                  ),
+                ),
+
+                GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => DetailPageFood1(),
+                      ),
+                    );
+                  },
+                  child: Cardrecommend(
+                    width: 110,
+                    item: ItemFoodModel(
+                      imagepath: "assets/images_food/burger2.png",
+                      name: "Super Burger",
+                      price: "Rp 34.000",
+                    ),
+                  ),
+                ),
+                GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => DetailPageFood1(),
+                      ),
+                    );
+                  },
+                  child: Cardrecommend(
+                    width: 150,
+                    height: 110,
+                    item: ItemFoodModel(
+                      imagepath: "assets/images_food/mie_skena.png",
+                      name: "Mie Skena",
+                      price: "Rp 30.000",
+                    ),
+                  ),
+                ),
+                GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => DetailPageFood1(),
+                      ),
+                    );
+                  },
+                  child: Cardrecommend(
+                    item: ItemFoodModel(
+                      imagepath: "assets/images_food/burger1.png",
+                      name: "Basic Burger",
+                      price: "Rp 24.000",
+                    ),
+                  ),
+                ),
+              ],
+            ),
           ),
         ],
       ),
